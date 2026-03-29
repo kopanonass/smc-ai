@@ -1,0 +1,5 @@
+{
+  "name": "ICT Signal AI",
+  "description": "Upload trading charts to get AI-powered Buy/Sell signals strictly following ICT (Inner Circle Trader) rules like Liquidity Grabs, FVG, and Order Blocks.",
+  "requestFramePermissions": []
+}
